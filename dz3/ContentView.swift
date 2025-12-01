@@ -17,6 +17,7 @@ struct ContentView: View {
             Text("To download a project, click Clobe and enter the Github repository URL")
             Text("To upload a project to Github, click Push")
             Text("I deleted this file")
+            Text("And downloaded again")
         }
         .padding()
     }
