@@ -14,6 +14,7 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("I'm learning Git!")
+            Text("To download a project, click Clobe and enter the Github repository URL")
         }
         .padding()
     }
